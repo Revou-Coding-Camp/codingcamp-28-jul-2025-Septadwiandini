@@ -1,0 +1,64 @@
+<html>
+<head>
+    <title>My Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <img src="../SEPTA DWI ANDINI/revou.png" alt="" width="50px">
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Our Profile</a>
+            <a href="#">Portofolio</a>
+            <a href="#">Message Us</a>
+        </nav>
+    </header>
+
+    <section class="welcome">
+        <h2 id="judul"></h2>
+        <p id="subjudul"></p>
+    </section>
+
+    <section class="headquarters">
+        <h3>Our Headquarter</h3>
+        <div class="locations">
+            <div class="circle">Jakarta</div>
+            <div class="circle">Bandung</div>
+            <div class="circle">Surabaya</div>
+        </div>
+    </section>
+
+    <section class="contact-form">
+        <h3>Message Us</h3>
+        <div class="form-container">
+            <form id="messageForm">
+                <label>Nama:
+                    <input type="text" id="nama" required>
+                </label>
+                <label>Tanggal Lahir:
+                    <input type="date" id="tanggal" required>
+                </label>
+                <label>Jenis Kelamin:
+                    <input type="radio" name="gender" value="Laki-Laki" required> Laki-Laki
+                    <input type="radio" name="gender" value="Perempuan"> Perempuan
+                </label>
+                <label>Pesan:
+                    <textarea id="pesan" rows="4" required></textarea>
+                </label>
+                <button type="submit">Submit</button>
+            </form>
+
+            <div class="output" id="outputBox">
+                <!-- Output ditampilkan di sini -->
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Created by RevoU</p>
+    </footer>
+    <script src="script.js"></script>
+    
+</body>
+</html>
